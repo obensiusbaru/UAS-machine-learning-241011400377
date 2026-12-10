@@ -12,7 +12,7 @@ Repositori ini berisi penyelesaian Tugas Ujian Akhir Semester (UAS) mata kuliah 
 
 ## 📂 Struktur Repositori
 ```text
-uas-machine-learning-241011400376/
+uas-machine-learning-241011400377/
 ├── README.md            # Identitas dan ringkasan hasil pengerjaan
 ├── tugas_UAS.ipynb      # Notebook utama yang sudah dijalankan lengkap (Run All)
 ├── Kopi_Data.csv        # Dataset segmentasi pelanggan kedai kopi (120 data, 2 fitur)
